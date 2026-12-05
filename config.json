@@ -1,0 +1,13 @@
+{
+  "random_seed": 42,
+  "image_alignment_tolerance_hours": 24,
+  "abstention_distance_quantile": 0.99,
+  "prediction_interval_coverage": 0.9,
+  "consistency_change_threshold": 0.5,
+  "fault_filter_window": 3,
+  "fault_rules": {
+    "abrupt_spike_zscore": 4.0,
+    "stuck_minimum_repeats": 5
+  },
+  "sensor_ranges": {}
+}
